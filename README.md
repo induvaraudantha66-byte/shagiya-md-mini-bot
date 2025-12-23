@@ -1,1 +1,2 @@
-# shagiya-md-mini-bot
+# SHAGGYA-MD-MINI-BOT
+A simple bot 
